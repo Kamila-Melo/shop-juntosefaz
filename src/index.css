@@ -1,4 +1,5 @@
 :root {
+  --gray: #b8b2a7; /* botão desabilitado */
   --green: #6a9a8f; /* header e botão Comprar */
   --green-dark: #4f7a6f; /* hover do botão */
   --cream: #faf6ef; /* fundo da página */
@@ -19,8 +20,6 @@ html,
 body,
 #root {
   width: 100%;
-  height: 100vh;
-  overflow: hidden;
   font-family: "Roboto", sans-serif;
 }
 

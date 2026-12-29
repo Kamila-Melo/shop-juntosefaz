@@ -1,16 +1,37 @@
-import { produtos, type Produto } from "./../../data/products";
+import { products } from "../../data/products";
+import type { Product } from "../../types/cart";
+import { useCart } from "../../contexts/CartContext";
 import "./Product.css";
 
 export default function Product() {
+  const { addItem } = useCart();
+
   return (
     <div className="product">
-      {produtos.map((produto: Produto) => (
-        <div key={produto.id} className="product-card">
-          <span className="product-image">{produto.imagem}</span>
-          <h2 className="product-name">{produto.nome}</h2>
-          <p className="product-description">{produto.descricao}</p>
-          <p className="product-price">R$ {produto.preco.toFixed(2)}</p>
-          <button className="product-button">Comprar</button>
+      {products.map((product: Product) => (
+        <div key={product.id} className="product-card">
+          <img
+            className="product-image"
+            src={product.image}
+            alt={product.name}
+          />
+          <h2 className="product-name">{product.name}</h2>
+          <p className="product-description">{product.description}</p>
+          <p className="product-price">
+            {product.price.toLocaleString("pt-BR", {
+              style: "currency",
+              currency: "BRL",
+            })}
+          </p>
+          {product.stock > 0 ? (
+            <button className="product-button" onClick={() => addItem(product)}>
+              Adicionar ao carrinho
+            </button>
+          ) : (
+            <button className="product-button disabled-button" disabled>
+              Esgotado
+            </button>
+          )}
         </div>
       ))}
     </div>

@@ -1,83 +1,92 @@
 import { type Product } from "../types/cart";
+import passadeira from "../assets/passadeira-600.jpg";
+import papaiNoel from "../assets/papai-noel-porta-600.jpg";
+import smurf from "../assets/smurf-600.jpg";
+import sousplat from "../assets/sousplat-rosa-600.jpg";
+import sousplats from "../assets/sousplats-rosa-600.jpg";
+import chaveiro from "../assets/mini-polvo-600.jpg";
+import bolsa from "../assets/bolsa-transversal-600.jpg";
+import tapete from "../assets/tapete-banheiro-600.jpg";
 
-export const produtos: Product[] = [
+export const products: Product[] = [
   {
     id: 1,
-    nome: "Sousplat de crochê redondo",
-    descricao: "Sousplat feito à mão em fio de algodão, ideal para mesa posta.",
-    preco: 45.0,
-    categoria: "Mesa posta",
-    imagem: "🧶",
-    estoque: 12,
+    name: "Sousplat de crochê redondo",
+    description:
+      "Sousplat feito à mão em fio de algodão, ideal para mesa posta.",
+    price: 45.0,
+    category: "Mesa posta",
+    image: sousplat,
+    stock: 12,
   },
   {
     id: 2,
-    nome: "Passadeira de crochê zigzag",
-    descricao:
+    name: "Passadeira de crochê zigzag",
+    description:
       "Caminho de mesa em zigzag marrom, mostarda e cru, com borlas nas pontas.",
-    preco: 280.0,
-    categoria: "Mesa posta",
-    imagem: "🧵",
-    estoque: 2,
+    price: 280.0,
+    category: "Mesa posta",
+    image: passadeira,
+    stock: 2,
   },
   {
     id: 3,
-    nome: "Mini polvo amigurumi chaveiro",
-    descricao:
+    name: "Mini polvo amigurumi chaveiro",
+    description:
       "Polvinho de amigurumi para chaveiro ou mochila, feito sob encomenda.",
-    preco: 28.0,
-    categoria: "Amigurumi",
-    imagem: "🐙",
-    estoque: 20,
+    price: 28.0,
+    category: "Amigurumi",
+    image: chaveiro,
+    stock: 0,
   },
   {
     id: 4,
-    nome: "Enfeite de porta de Natal",
-    descricao:
+    name: "Enfeite de porta de Natal",
+    description:
       "Papai Noel de crochê com barba volumosa para pendurar na porta.",
-    preco: 85.0,
-    categoria: "Natal",
-    imagem: "🎅",
-    estoque: 5,
+    price: 85.0,
+    category: "Natal",
+    image: papaiNoel,
+    stock: 5,
   },
   {
     id: 5,
-    nome: "Kit 4 sousplats de crochê",
-    descricao:
+    name: "Kit 4 sousplats de crochê",
+    description:
       "Conjunto com quatro sousplats redondos para mesa de quatro lugares.",
-    preco: 160.0,
-    categoria: "Mesa posta",
-    imagem: "🍽️",
-    estoque: 6,
+    price: 160.0,
+    category: "Mesa posta",
+    image: sousplats,
+    stock: 6,
   },
   {
     id: 6,
-    nome: "Amigurumi personalizado",
-    descricao:
+    name: "Amigurumi personalizado",
+    description:
       "Personagem ou bichinho feito sob encomenda a partir de uma foto.",
-    preco: 120.0,
-    categoria: "Amigurumi",
-    imagem: "🧸",
-    estoque: 3,
+    price: 120.0,
+    category: "Amigurumi",
+    image: smurf,
+    stock: 3,
   },
   {
     id: 7,
-    nome: "Tapete de crochê para banheiro",
-    descricao:
+    name: "Tapete de crochê para banheiro",
+    description:
       "Tapete antiderrapante feito à mão em fio de malha, várias cores.",
-    preco: 65.0,
-    categoria: "Casa",
-    imagem: "🛁",
-    estoque: 8,
+    price: 65.0,
+    category: "Casa",
+    image: tapete,
+    stock: 8,
   },
   {
     id: 8,
-    nome: "Bolsa de crochê transversal",
-    descricao:
+    name: "Bolsa de crochê transversal",
+    description:
       "Bolsa artesanal com alça regulável e forro interno, feita sob encomenda.",
-    preco: 140.0,
-    categoria: "Acessórios",
-    imagem: "👜",
-    estoque: 4,
+    price: 140.0,
+    category: "Acessórios",
+    image: bolsa,
+    stock: 4,
   },
 ];

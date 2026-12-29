@@ -2,4 +2,22 @@
   background-color: #659a90;
   color: #fff;
   padding: 2rem 5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 12rem;
+  height: auto;
+}
+
+.shopping-cart-icon {
+  font-size: 9rem;
+  cursor: pointer;
+  position: relative;
 }

@@ -78,7 +78,7 @@ export function CartProvider({ children }: { children: ReactNode }) {
   const value = useMemo(() => {
     const totalItems = items.reduce((acc, item) => acc + item.quantity, 0);
     const subtotal = items.reduce(
-      (acc, item) => acc + item.preco * item.quantity,
+      (acc, item) => acc + item.price * item.quantity,
       0,
     );
 
