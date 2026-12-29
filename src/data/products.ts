@@ -1,14 +1,6 @@
-export interface Produto {
-  id: number;
-  nome: string;
-  descricao: string;
-  preco: number;
-  categoria: string;
-  imagem: string; // emoji usado como imagem provisória
-  estoque: number;
-}
+import { type Product } from "../types/cart";
 
-export const produtos: Produto[] = [
+export const produtos: Product[] = [
   {
     id: 1,
     nome: "Sousplat de crochê redondo",
