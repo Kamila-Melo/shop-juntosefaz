@@ -2,10 +2,12 @@ import { useCart } from "../../contexts/CartContext";
 import CloseIcon from "@mui/icons-material/Close";
 import "./Cart.css";
 import { useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 
 export default function Cart({ onClose = () => {} }) {
   const { items, totalItems, subtotal, removeItem, updateQuantity, clearCart } =
     useCart();
+  const location = useLocation();
 
   const handleClose = (e: React.MouseEvent<HTMLDivElement>) => {
     if ((e.target as HTMLDivElement).id === "modal") onClose();
@@ -18,6 +20,10 @@ export default function Cart({ onClose = () => {} }) {
     document.addEventListener("keydown", handleKeyDown);
     return () => document.removeEventListener("keydown", handleKeyDown);
   }, [onClose]);
+
+  const onCheckout = () => {
+    onClose();
+  };
 
   return (
     <div>
@@ -48,9 +54,9 @@ export default function Cart({ onClose = () => {} }) {
           {items.length === 0 && (
             <div className="empty-cart">
               <p>Seu carrinho está vazio.</p>
-              <button className="button-empty-cart" onClick={onClose}>
+              <Link to="/" className="button-empty-cart" onClick={onClose}>
                 Ver produtos
-              </button>
+              </Link>
             </div>
           )}
           <div className="shopping">
@@ -93,7 +99,17 @@ export default function Cart({ onClose = () => {} }) {
             })}
           </div>
           {items.length > 0 && (
-            <div className="clear-cart">
+            <div className="buttons-cart">
+              <Link
+                to="/checkout"
+                className="button-checkout"
+                onClick={(event) => {
+                  if (location.pathname === "/checkout") event.preventDefault();
+                  onCheckout();
+                }}
+              >
+                Finalizar Compra
+              </Link>
               <button onClick={clearCart} className="button-clear">
                 Limpar carrinho
               </button>

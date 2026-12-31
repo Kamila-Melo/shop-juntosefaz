@@ -71,7 +71,7 @@
   margin-bottom: 2rem;
 }
 
-.empty-cart > button {
+.button-empty-cart {
   background-color: var(--green);
   color: white;
   border: none;
@@ -80,6 +80,7 @@
   cursor: pointer;
   font-size: 1.4rem;
   font-weight: bold;
+  text-decoration: none;
 }
 
 .shopping {
@@ -145,15 +146,33 @@
   font-weight: bold;
 }
 
-.clear-cart {
+.buttons-cart {
+  width: 100%;
   height: 20vh;
+  padding: 2rem 1rem;
   text-align: center;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 1rem;
+}
+
+.button-checkout {
+  width: 100%;
+  background-color: var(--green);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 0.4rem;
+  cursor: pointer;
+  font-size: 1.4rem;
+  font-weight: bold;
+  text-decoration: none;
 }
 
 .button-clear {
+  width: 100%;
   background-color: var(--terracotta);
   color: white;
   border: none;

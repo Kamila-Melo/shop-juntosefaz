@@ -1,15 +1,18 @@
 import Header from "./components/Header/Header";
-import Store from "./pages/Store";
 import Footer from "./components/Footer/Footer";
 import { CartProvider } from "./contexts/CartContext";
+import { BrowserRouter } from "react-router-dom";
+import RoutesApp from "./routes";
 
 function App() {
   return (
-    <CartProvider>
-      <Header />
-      <Store />
-      <Footer />
-    </CartProvider>
+    <BrowserRouter>
+      <CartProvider>
+        <Header />
+        <RoutesApp />
+        <Footer />
+      </CartProvider>
+    </BrowserRouter>
   );
 }
 

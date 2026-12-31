@@ -4,6 +4,7 @@ import { useCart } from "../../contexts/CartContext";
 import "./Header.css";
 import ShoppingCartIcon from "@mui/icons-material/ShoppingCart";
 import Logo from "../../assets/logo.png";
+import { Link } from "react-router-dom";
 
 export default function Header() {
   const [isModalVisible, setIsModalVisible] = useState(false);
@@ -17,12 +18,14 @@ export default function Header() {
     <div>
       <header className="header">
         <div className="logo-container">
-          <img src={Logo} alt="Logo" className="logo" />
+          <Link to="/" aria-label="Linhas & Lendas, voltar para a loja">
+            <img src={Logo} alt="Logo" className="logo" />
+          </Link>
         </div>
         <div>
           <ShoppingCartIcon
             onClick={modalVisible}
-            sx={{ fontSize: 32 }}
+            sx={{ fontSize: 32, color: "#d2d4b1" }}
             className="shopping-cart-icon"
             aria-label="Abrir carrinho de compras"
           />

@@ -1,6 +1,7 @@
 .footer {
+  height: 10rem;
   background-color: var(--green);
-  color: var(--cream);
+  color: #d2d4b1;
   border-top: 1px solid #dee2e6;
   padding: 20px 0;
   text-align: center;
